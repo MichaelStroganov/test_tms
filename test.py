@@ -7,4 +7,4 @@ df_res = pd.DataFrame({
     'diff2sigma': [diff_sigma_2_ios, diff_sigma_2_android, diff_sigma_2_PC],
     'diff3sigma': [diff_sigma_3_ios, diff_sigma_3_android, diff_sigma_3_PC]
 })
-print(df_res)
+df_res
